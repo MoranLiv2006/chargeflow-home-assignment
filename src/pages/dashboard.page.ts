@@ -47,16 +47,4 @@ export class DashboardPage extends BasePage {
         // await this.clickOnElement(this.navigation.itemsLink);
         await this.navigation.goToItems();
     }
-
-    // private dashboardHeader = () => this.page.locator('h1');
-
-    // async waitForDashboardLoad() {
-    //     // Sync point: Wait for URL AND element to prevent flakes
-    //     await this.page.waitForURL(/.*dashboard/);
-    //     await this.dashboardHeader().waitFor({state: 'visible', timeout: 10000});
-    // }
-    //
-    // async getHeaderTitle() {
-    //     return await this.dashboardHeader().innerText();
-    // }
 }
