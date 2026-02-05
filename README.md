@@ -67,7 +67,7 @@ The project is divided into logical layers to separate test intent from implemen
 
 ### Bonus challenges
 
-This is project I've implemented the follow bonus challenges:
+This project includes the following bonus challenges:
 
 1. **Custom Playwright Fixtures** Used CustomWorld in src/support/custom-world.ts to manage Page Object instances.
 2. **Accessibility Testing** Integrated axe-playwright into LoginPage.ts to scan for WCAG violations.
