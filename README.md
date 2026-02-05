@@ -51,6 +51,7 @@ I created these tags:
 To run tests in a parallel way, just add the following suffix to the command you're wish to run: `--parallel 4`, for
 example:
 `npx cucumber-js --parallel 4`
+
 ---
 The project is divided into logical layers to separate test intent from implementation details:
 
@@ -70,6 +71,6 @@ This is project I've implemented the follow bonus challenges:
 
 1. **Custom Playwright Fixtures** Used CustomWorld in src/support/custom-world.ts to manage Page Object instances.
 2. **Accessibility Testing** Integrated axe-playwright into LoginPage.ts to scan for WCAG violations.
-3. **Environment Config** Used dotenv to load BASE_URL and login credentials.			
-4. **Parallel Execution** Configured cucumber.js to support multi-worker runs.			
+3. **Environment Config** Used dotenv to load BASE_URL and login credentials.
+4. **Parallel Execution** Configured cucumber.js to support multi-worker runs.
 5. **Custom Reporter** Created src/support/reporter.ts using cucumber-html-reporter.			
