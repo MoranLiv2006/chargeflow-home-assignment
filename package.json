@@ -1,10 +1,18 @@
 {
-  "name": "${PROJECT_NAME}",
+  "name": "chargeflow-qa-assignment",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "cucumber-js",
+    "test:parallel": "cucumber-js -p parallel",
+    "report": "ts-node src/support/reporter.ts"
   },
-  "private": true
+  "dependencies": {
+    "@axe-core/playwright": "^4.8.1",
+    "@cucumber/cucumber": "^10.3.1",
+    "@playwright/test": "^1.41.2",
+    "cucumber-html-reporter": "^5.5.0",
+    "dotenv": "^16.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
 }
