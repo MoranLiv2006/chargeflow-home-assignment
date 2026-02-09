@@ -16,6 +16,11 @@ Make sure to install all the dependencies using the command:
 npm install
 ```
 
+Install playwright:
+```bash
+npm init playwright@latest
+```
+---
 ### How to run tests:
 
 To run all the tests:
