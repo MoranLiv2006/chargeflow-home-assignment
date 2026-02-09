@@ -1,0 +1,1677 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "dashboard-page;dashboard-loads-correctly",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Dashboard loads correctly",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 356227800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2150655299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "the dashboard title should be visible and matched",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8028400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "the welcome message should contain the user email",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4224900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "the number of cards should be 2",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5065899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 28200300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashboard-page;validate-cards-titles-are-as-expected",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "Validate cards titles are as expected",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 365898600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2123479299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "cards titles should be either \"Open Items\" or \"Reviewed Items\"",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28414700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 31594699
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashboard-page;click-on-items-tab-navigates-properly",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Click on Items tab navigates properly",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 331179500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2281323100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I click on the items button",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 74474100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I navigate to the items page",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6982600
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 36619700
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashboard-page;click-on-logout-tab-navigates-properly",
+        "keyword": "Scenario",
+        "line": 19,
+        "name": "Click on Logout tab navigates properly",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 358747100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2114906400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I click on the logout button",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36982500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "I navigate back to the login page",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4006199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 31647200
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "dashboard-page",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Dashboard Page",
+    "tags": [],
+    "uri": "features\\dashboard.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "items-page;items-page-loads-correctly",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Items page loads correctly",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 134667999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1521453199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I click on the items button",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34137100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the items table is visible",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:110"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 888322499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "the items page title is visible and correct",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:102"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3792300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "the number of rows should be 5",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:106"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3315000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "all rows should have ID, title, amount, and status",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:114"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 51837900
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 26591199
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "items-page;check-item-row-content",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Check item row content",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 179328400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1479773799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I click on the items button",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36895300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the items table is visible",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:110"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 888840400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "all item IDs should start with \"ITM-100\"",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:123"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20554799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "all status badges should be valid",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:129"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20123100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 28252099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 13
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "items-page;open-item-dialog-for-first-row",
+        "keyword": "Scenario",
+        "line": 18,
+        "name": "Open item dialog for first row",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 166685399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1562063599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I click on the items button",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32864199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the items table is visible",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:110"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 889496700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "I click on the first item from the items list",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:136"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46657499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "a dialog should be open",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:147"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4937900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "the dialog should show the correct title, amount, and status",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:152"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18848399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 45096800
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "items-page;dialog-close-button",
+        "keyword": "Scenario",
+        "line": 23,
+        "name": "Dialog close button",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 71093799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1531866600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I click on the items button",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23132300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the items table is visible",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:110"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 878742300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 24,
+            "name": "I click on the first item from the items list",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:136"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 65614000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 25,
+            "name": "a dialog should be open",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:147"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5854799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 26,
+            "name": "I click on the \"Close\" button",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:163"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 33892200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 27,
+            "name": "the dialog should be closed",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:181"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6653900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "the items table is visible",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:110"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3094300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 23704600
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "items-page;dialog-mark-as-reviewed-button",
+        "keyword": "Scenario",
+        "line": 31,
+        "name": "Dialog Mark as Reviewed button",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 133971199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1562506299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I click on the items button",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 41704499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the items table is visible",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:110"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 893638800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 32,
+            "name": "I click on the first item from the items list",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:136"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34687099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 33,
+            "name": "a dialog should be open",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:147"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3462900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 34,
+            "name": "I click on the \"Mark as Reviewed\" button",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:163"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32590700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 35,
+            "name": "the status should change to \"Reviewed\"",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:186"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6590100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 36,
+            "name": "the \"Mark as Reviewed\" button should not be visible",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:190"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3663099
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 31117799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 30
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "items-page;marking-item-as-review-should-be-reflect-in-the-items-table-as-well",
+        "keyword": "Scenario",
+        "line": 39,
+        "name": "Marking item as Review should be reflect in the items table as well",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 131041699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1561811200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I click on the items button",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 41268300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the items table is visible",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:110"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 893941999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 40,
+            "name": "I click on the first item from the items list",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:136"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34562200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 41,
+            "name": "a dialog should be open",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:147"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3458899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 42,
+            "name": "I click on the \"Mark as Reviewed\" button",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:163"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32589599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 43,
+            "name": "the status should change to \"Reviewed\"",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:186"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6831899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 44,
+            "name": "I click on the \"Close\" button",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:163"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 25498500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 45,
+            "name": "the status of the first item should be \"Reviewed\"",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:198"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5685300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 43187300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 38
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "items-page;click-on-logout-tab-navigates-properly",
+        "keyword": "Scenario",
+        "line": 47,
+        "name": "Click on Logout tab navigates properly",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 111594600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1532387700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I click on the items button",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32127599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the items table is visible",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:110"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 879207199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 48,
+            "name": "I click on the logout button",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23991599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 49,
+            "name": "I navigate back to the login page",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2219100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 27417900
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "items-page;click-on-dashboard-tab-navigates-properly",
+        "keyword": "Scenario",
+        "line": 51,
+        "name": "Click on Dashboard tab navigates properly",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 109229199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I'm on the dashboard page after I logged in successfully",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1502964900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I click on the items button",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30055899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the items table is visible",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:110"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 902072600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 52,
+            "name": "I click on the dashboard button",
+            "match": {
+              "location": "src\\steps\\items.steps.ts:203"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 42255000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 53,
+            "name": "the dashboard title should be visible and matched",
+            "match": {
+              "location": "src\\steps\\dashboard.steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6841899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 33118700
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "items-page",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Items Page",
+    "tags": [],
+    "uri": "features\\items.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;titles-validation",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Titles validation",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 179964200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 312519000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "The title and the subtitle should be visible and correct",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9584500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 18363800
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;successful-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Successful login with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 172940800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 318702299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I login with valid credentials",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 56697799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "I should be redirected to the Dashboard page",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 895796599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 17181000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;validation-for-wrong-email",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "Validation for wrong email",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 172422300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 595121799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I enter email \"wrong@email.com\" and password \"Password123!\"",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 50050100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "I should see an error message",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 882887000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 33268000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;validation-for-wrong-password",
+        "keyword": "Scenario",
+        "line": 21,
+        "name": "Validation for wrong password",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 158390400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 583679400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 22,
+            "name": "I enter email \"qa@chargeflow.com\" and password \"123\"",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 53640000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "I should see an error message",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 883451999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 32503199
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 20
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;validation-for-empty-email",
+        "keyword": "Scenario",
+        "line": 26,
+        "name": "Validation for empty email",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 75333699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 538236199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 27,
+            "name": "I enter email \"\" and password \"123\"",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 50508599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "I should see a validation alert \"Please fill out this field\" in the email input",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19104000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 16604599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 25
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;validation-for-empty-password",
+        "keyword": "Scenario",
+        "line": 31,
+        "name": "Validation for empty password",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 64573699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 254424400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 32,
+            "name": "I enter email \"qa@chargeflow.com\" and password \"\"",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 79675699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 33,
+            "name": "I should see a validation alert \"Please fill out this field\" in the password input",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18236699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 16561600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 30
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;login-page-meets-accessibility-standards",
+        "keyword": "Scenario",
+        "line": 36,
+        "name": "Login page meets accessibility standards",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 76412300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 529454499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 37,
+            "name": "the page should be accessible",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 343946799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 19532000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@accessibility",
+            "line": 35
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login Functionality",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]
